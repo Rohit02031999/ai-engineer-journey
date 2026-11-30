@@ -1,0 +1,16 @@
+{
+  "expenses": [
+    {
+      "amount": 500,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-08-09"
+    },
+    {
+      "amount": 100,
+      "category": "travel",
+      "description": "travel",
+      "date": "2026-09-09"
+    }
+  ]
+}
