@@ -11,6 +11,19 @@
       "category": "travel",
       "description": "travel",
       "date": "2026-09-09"
+    },
+    {
+      "amount": 599,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-09-09"
+    },
+    {
+      "amount": 599,
+      "category": "recharge",
+      "description": "Netflix",
+      "date": "2026-09-09",
+      "occurrence": "monthly"
     }
   ]
 }

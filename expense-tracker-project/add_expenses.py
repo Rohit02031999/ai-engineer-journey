@@ -22,10 +22,26 @@ class AddExpenses:
         except:
             expense_file_data = {"expenses": []}
 
-        if not expense_file_data:
+        if not expense_details:
             expense_file_data = {"expenses": []}
         else:
             expense_file_data["expenses"].append(expense_details)
         
         with open("expenses.json", "w") as expense_file:
             json.dump(expense_file_data, expense_file, indent = 2)
+
+
+class RecurringExpense (AddExpenses):
+
+    def __init__(self, amount, category, description, date, occurrence):
+        super().__init__(amount, category, description, date)
+        self.occurrence = occurrence
+
+    def add_expense(self, amount, category, description, date, occurrence):
+        expense_details = {}
+        expense_details["amount"] = amount
+        expense_details["category"] = category
+        expense_details["description"] = description
+        expense_details["date"] = date.isoformat()
+        expense_details["occurrence"] = occurrence
+        super().dump_json(expense_details) 
