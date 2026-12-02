@@ -1,5 +1,6 @@
 import json
 from show_expenses import ShowExpenses
+import traceback
 class DeleteExpense:
 
     def __init__(self, deleteValue):
@@ -9,12 +10,7 @@ class DeleteExpense:
         try:
             with open("expenses.json", "r") as expense_list_file:
                 expense_list_data = json.load(expense_list_file)
-        except:
-            expense_list_data = {}
 
-        if not expense_list_data:
-            print("No expense is present yet to delete.")
-        else:
             foundExpense = False
             updated_expense_list_data = {"expenses": []}
             for eachExpense in expense_list_data["expenses"]:
@@ -31,3 +27,6 @@ class DeleteExpense:
                 print("Successfully deleted the expense with ID value {}.".format(deleteValue))
                 show_expense = ShowExpenses()
                 show_expense.show_all_expense()
+        except:
+            print("No expense is present yet to delete.")
+            traceback.print_exc()

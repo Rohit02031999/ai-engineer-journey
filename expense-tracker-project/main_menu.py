@@ -3,6 +3,7 @@ from add_expenses import AddExpenses, RecurringExpense
 from show_expenses import ShowExpenses
 from filter_category import FilterCategory
 from delete_expense import DeleteExpense
+from show_summary import ShowSummary
 import traceback
 class MainMenu:
 
@@ -49,6 +50,9 @@ class MainMenu:
                     filter_value = input("Enter the category name: ")
                     filter_category = FilterCategory(filter_value)
                     filter_category.show_filter_value(filter_value)
+                elif(user_input == 5):
+                    show_summary_inst = ShowSummary()
+                    show_summary_inst.show_all_expense_summary()
                 elif(user_input == 6):
                     delete_value = int(input("Enter the expense ID: "))
                     delete_expns_inst = DeleteExpense(delete_value)

@@ -1,4 +1,5 @@
 import json
+import traceback
 class FilterCategory:
 
     def __init__(self, filterValue):
@@ -8,12 +9,7 @@ class FilterCategory:
         try:
             with open("expenses.json", "r") as expense_list_file:
                 expense_list_data = json.load(expense_list_file)
-        except:
-            expense_list_data = {}
 
-        if not expense_list_data:
-            print("No expenses are recorded yet.")
-        else:
             for eachExpense in expense_list_data["expenses"]:
                 if(eachExpense.get("category") != filterValue):
                     continue
@@ -23,3 +19,6 @@ class FilterCategory:
                         continue
                     expenseRowValue+= str(eachExpense[eachCategory]) + ' | '
                 print(expenseRowValue[:-2])
+        except:
+            print("No expenses are recorded yet.")
+            traceback.print_exc()
