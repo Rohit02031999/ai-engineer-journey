@@ -1,0 +1,810 @@
+{
+  "expenses": [
+    {
+      "amount": 500,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-08-09",
+      "id": 1
+    },
+    {
+      "amount": 100,
+      "category": "travel",
+      "description": "travel",
+      "date": "2026-09-09",
+      "id": 2
+    },
+    {
+      "amount": 400,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-10-10",
+      "id": 5
+    },
+    {
+      "amount": 699,
+      "category": "Subscription",
+      "description": "Netflix",
+      "date": "2026-08-08",
+      "occurrence": "monthly",
+      "id": 4
+    },
+    {
+      "amount": 800,
+      "category": "travel",
+      "description": "travel",
+      "date": "2026-09-03",
+      "id": 5
+    },
+    {
+      "amount": 100,
+      "category": "food",
+      "description": "breakfast",
+      "date": "2026-12-11",
+      "id": 6
+    },
+    {
+      "amount": 566,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-11-11",
+      "id": 7
+    },
+    {
+      "amount": 677,
+      "category": "fun",
+      "description": "fun park",
+      "date": "2026-01-01",
+      "id": 8
+    },
+    {
+      "amount": 525,
+      "category": "fun",
+      "description": "fun park",
+      "date": "2026-05-21",
+      "id": 9
+    },
+    {
+      "amount": 262,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-02-22",
+      "id": 10
+    },
+    {
+      "amount": 379,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-02-14",
+      "id": 11
+    },
+    {
+      "amount": 232,
+      "category": "shopping",
+      "description": "books",
+      "date": "2026-01-16",
+      "id": 12
+    },
+    {
+      "amount": 199,
+      "category": "food",
+      "description": "coffee",
+      "date": "2026-09-16",
+      "id": 13
+    },
+    {
+      "amount": 2698,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-04-12",
+      "id": 14
+    },
+    {
+      "amount": 459,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-10-07",
+      "id": 15
+    },
+    {
+      "amount": 147,
+      "category": "Subscription",
+      "description": "Spotify",
+      "date": "2026-10-29",
+      "occurrence": "monthly",
+      "id": 16
+    },
+    {
+      "amount": 914,
+      "category": "food",
+      "description": "dinner",
+      "date": "2026-08-05",
+      "id": 17
+    },
+    {
+      "amount": 658,
+      "category": "game",
+      "description": "PlayStation Plus",
+      "date": "2026-04-21",
+      "id": 18
+    },
+    {
+      "amount": 1159,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-07-14",
+      "id": 19
+    },
+    {
+      "amount": 128,
+      "category": "food",
+      "description": "snacks",
+      "date": "2026-11-06",
+      "id": 20
+    },
+    {
+      "amount": 4163,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-10-02",
+      "id": 21
+    },
+    {
+      "amount": 70,
+      "category": "food",
+      "description": "street food",
+      "date": "2026-10-10",
+      "id": 22
+    },
+    {
+      "amount": 1716,
+      "category": "game",
+      "description": "controller accessories",
+      "date": "2026-07-05",
+      "id": 23
+    },
+    {
+      "amount": 3685,
+      "category": "shopping",
+      "description": "shoes",
+      "date": "2026-02-05",
+      "id": 24
+    },
+    {
+      "amount": 228,
+      "category": "food",
+      "description": "coffee",
+      "date": "2026-02-10",
+      "id": 25
+    },
+    {
+      "amount": 32,
+      "category": "travel",
+      "description": "bus fare",
+      "date": "2026-07-14",
+      "id": 26
+    },
+    {
+      "amount": 847,
+      "category": "game",
+      "description": "in-game currency",
+      "date": "2026-03-25",
+      "id": 27
+    },
+    {
+      "amount": 713,
+      "category": "game",
+      "description": "PlayStation Plus",
+      "date": "2026-12-10",
+      "id": 28
+    },
+    {
+      "amount": 1777,
+      "category": "game",
+      "description": "controller accessories",
+      "date": "2026-02-06",
+      "id": 29
+    },
+    {
+      "amount": 650,
+      "category": "shopping",
+      "description": "home decor",
+      "date": "2026-10-01",
+      "id": 30
+    },
+    {
+      "amount": 417,
+      "category": "fun",
+      "description": "movie tickets",
+      "date": "2026-08-25",
+      "id": 31
+    },
+    {
+      "amount": 1439,
+      "category": "Subscription",
+      "description": "Amazon Prime",
+      "date": "2026-04-23",
+      "occurrence": "monthly",
+      "id": 32
+    },
+    {
+      "amount": 96,
+      "category": "food",
+      "description": "coffee",
+      "date": "2026-06-11",
+      "id": 33
+    },
+    {
+      "amount": 434,
+      "category": "Subscription",
+      "description": "Amazon Prime",
+      "date": "2026-04-19",
+      "occurrence": "monthly",
+      "id": 34
+    },
+    {
+      "amount": 93,
+      "category": "travel",
+      "description": "auto rickshaw",
+      "date": "2026-07-22",
+      "id": 35
+    },
+    {
+      "amount": 1585,
+      "category": "fun",
+      "description": "concert",
+      "date": "2026-05-16",
+      "id": 36
+    },
+    {
+      "amount": 389,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-10-27",
+      "id": 37
+    },
+    {
+      "amount": 177,
+      "category": "Subscription",
+      "description": "iCloud storage",
+      "date": "2026-07-05",
+      "occurrence": "monthly",
+      "id": 38
+    },
+    {
+      "amount": 1160,
+      "category": "travel",
+      "description": "train ticket",
+      "date": "2026-02-16",
+      "id": 39
+    },
+    {
+      "amount": 89,
+      "category": "food",
+      "description": "breakfast",
+      "date": "2026-11-18",
+      "id": 40
+    },
+    {
+      "amount": 74,
+      "category": "travel",
+      "description": "bus fare",
+      "date": "2026-11-02",
+      "id": 41
+    },
+    {
+      "amount": 147,
+      "category": "food",
+      "description": "street food",
+      "date": "2026-11-02",
+      "id": 42
+    },
+    {
+      "amount": 139,
+      "category": "Subscription",
+      "description": "iCloud storage",
+      "date": "2026-10-11",
+      "occurrence": "monthly",
+      "id": 43
+    },
+    {
+      "amount": 158,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-12-16",
+      "id": 44
+    },
+    {
+      "amount": 696,
+      "category": "shopping",
+      "description": "accessories",
+      "date": "2026-11-25",
+      "id": 45
+    },
+    {
+      "amount": 2804,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-08-11",
+      "id": 46
+    },
+    {
+      "amount": 306,
+      "category": "travel",
+      "description": "fuel",
+      "date": "2026-05-15",
+      "id": 47
+    },
+    {
+      "amount": 515,
+      "category": "shopping",
+      "description": "accessories",
+      "date": "2026-09-17",
+      "id": 48
+    },
+    {
+      "amount": 2379,
+      "category": "food",
+      "description": "groceries",
+      "date": "2026-11-08",
+      "id": 49
+    },
+    {
+      "amount": 502,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-03-24",
+      "id": 50
+    },
+    {
+      "amount": 151,
+      "category": "shopping",
+      "description": "accessories",
+      "date": "2026-11-03",
+      "id": 51
+    },
+    {
+      "amount": 139,
+      "category": "game",
+      "description": "in-game currency",
+      "date": "2026-02-27",
+      "id": 52
+    },
+    {
+      "amount": 744,
+      "category": "game",
+      "description": "PlayStation Plus",
+      "date": "2026-01-30",
+      "id": 53
+    },
+    {
+      "amount": 311,
+      "category": "travel",
+      "description": "train ticket",
+      "date": "2026-02-13",
+      "id": 54
+    },
+    {
+      "amount": 1283,
+      "category": "fun",
+      "description": "concert",
+      "date": "2026-09-30",
+      "id": 55
+    },
+    {
+      "amount": 606,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-10-09",
+      "id": 56
+    },
+    {
+      "amount": 370,
+      "category": "travel",
+      "description": "metro card recharge",
+      "date": "2026-11-07",
+      "id": 57
+    },
+    {
+      "amount": 178,
+      "category": "Subscription",
+      "description": "Spotify",
+      "date": "2026-10-04",
+      "occurrence": "monthly",
+      "id": 58
+    },
+    {
+      "amount": 708,
+      "category": "fun",
+      "description": "bowling",
+      "date": "2026-12-10",
+      "id": 59
+    },
+    {
+      "amount": 748,
+      "category": "fun",
+      "description": "bowling",
+      "date": "2026-09-22",
+      "id": 60
+    },
+    {
+      "amount": 325,
+      "category": "Subscription",
+      "description": "Netflix",
+      "date": "2026-04-26",
+      "occurrence": "monthly",
+      "id": 61
+    },
+    {
+      "amount": 4937,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-04-28",
+      "id": 62
+    },
+    {
+      "amount": 829,
+      "category": "shopping",
+      "description": "shoes",
+      "date": "2026-02-06",
+      "id": 63
+    },
+    {
+      "amount": 130,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-04-28",
+      "id": 64
+    },
+    {
+      "amount": 488,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-02-06",
+      "id": 65
+    },
+    {
+      "amount": 1940,
+      "category": "shopping",
+      "description": "shoes",
+      "date": "2026-12-09",
+      "id": 66
+    },
+    {
+      "amount": 153,
+      "category": "Subscription",
+      "description": "Spotify",
+      "date": "2026-03-09",
+      "occurrence": "yearly",
+      "id": 67
+    },
+    {
+      "amount": 80,
+      "category": "travel",
+      "description": "bus fare",
+      "date": "2026-07-28",
+      "id": 68
+    },
+    {
+      "amount": 149,
+      "category": "travel",
+      "description": "travel",
+      "date": "2026-12-04",
+      "id": 69
+    },
+    {
+      "amount": 1166,
+      "category": "Subscription",
+      "description": "Amazon Prime",
+      "date": "2026-07-30",
+      "occurrence": "yearly",
+      "id": 70
+    },
+    {
+      "amount": 1189,
+      "category": "fun",
+      "description": "fun park",
+      "date": "2026-12-01",
+      "id": 71
+    },
+    {
+      "amount": 562,
+      "category": "fun",
+      "description": "fun park",
+      "date": "2026-07-26",
+      "id": 72
+    },
+    {
+      "amount": 411,
+      "category": "fun",
+      "description": "bowling",
+      "date": "2026-05-08",
+      "id": 73
+    },
+    {
+      "amount": 579,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-03-13",
+      "id": 74
+    },
+    {
+      "amount": 136,
+      "category": "Subscription",
+      "description": "Spotify",
+      "date": "2026-08-25",
+      "occurrence": "monthly",
+      "id": 75
+    },
+    {
+      "amount": 450,
+      "category": "food",
+      "description": "pizza",
+      "date": "2026-01-26",
+      "id": 76
+    },
+    {
+      "amount": 215,
+      "category": "fun",
+      "description": "arcade",
+      "date": "2026-02-17",
+      "id": 77
+    },
+    {
+      "amount": 536,
+      "category": "travel",
+      "description": "cab ride",
+      "date": "2026-09-06",
+      "id": 78
+    },
+    {
+      "amount": 174,
+      "category": "Subscription",
+      "description": "Spotify",
+      "date": "2026-07-25",
+      "occurrence": "monthly",
+      "id": 79
+    },
+    {
+      "amount": 304,
+      "category": "travel",
+      "description": "fuel",
+      "date": "2026-07-19",
+      "id": 80
+    },
+    {
+      "amount": 684,
+      "category": "game",
+      "description": "in-game currency",
+      "date": "2026-08-05",
+      "id": 81
+    },
+    {
+      "amount": 384,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-12-05",
+      "id": 82
+    },
+    {
+      "amount": 1634,
+      "category": "fun",
+      "description": "concert",
+      "date": "2026-04-08",
+      "id": 83
+    },
+    {
+      "amount": 489,
+      "category": "game",
+      "description": "Steam sale",
+      "date": "2026-10-24",
+      "id": 84
+    },
+    {
+      "amount": 262,
+      "category": "fun",
+      "description": "arcade",
+      "date": "2026-06-10",
+      "id": 85
+    },
+    {
+      "amount": 748,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-09-02",
+      "id": 86
+    },
+    {
+      "amount": 472,
+      "category": "shopping",
+      "description": "accessories",
+      "date": "2026-01-30",
+      "id": 87
+    },
+    {
+      "amount": 1161,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-02-05",
+      "id": 88
+    },
+    {
+      "amount": 3165,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-05-01",
+      "id": 89
+    },
+    {
+      "amount": 681,
+      "category": "Subscription",
+      "description": "Netflix",
+      "date": "2026-10-19",
+      "occurrence": "monthly",
+      "id": 90
+    },
+    {
+      "amount": 331,
+      "category": "shopping",
+      "description": "skincare",
+      "date": "2026-11-14",
+      "id": 91
+    },
+    {
+      "amount": 199,
+      "category": "food",
+      "description": "street food",
+      "date": "2026-10-17",
+      "id": 92
+    },
+    {
+      "amount": 2636,
+      "category": "shopping",
+      "description": "electronics",
+      "date": "2026-04-15",
+      "id": 93
+    },
+    {
+      "amount": 260,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-05-03",
+      "id": 94
+    },
+    {
+      "amount": 368,
+      "category": "game",
+      "description": "in-game currency",
+      "date": "2026-12-10",
+      "id": 95
+    },
+    {
+      "amount": 768,
+      "category": "fun",
+      "description": "bowling",
+      "date": "2026-06-11",
+      "id": 96
+    },
+    {
+      "amount": 619,
+      "category": "food",
+      "description": "lunch",
+      "date": "2026-11-15",
+      "id": 97
+    },
+    {
+      "amount": 700,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-10-03",
+      "id": 98
+    },
+    {
+      "amount": 693,
+      "category": "travel",
+      "description": "train ticket",
+      "date": "2026-03-09",
+      "id": 99
+    },
+    {
+      "amount": 2401,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-07-09",
+      "id": 100
+    },
+    {
+      "amount": 2044,
+      "category": "game",
+      "description": "Steam sale",
+      "date": "2026-10-06",
+      "id": 101
+    },
+    {
+      "amount": 926,
+      "category": "fun",
+      "description": "bowling",
+      "date": "2026-12-01",
+      "id": 102
+    },
+    {
+      "amount": 3135,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-10-11",
+      "id": 103
+    },
+    {
+      "amount": 662,
+      "category": "game",
+      "description": "controller accessories",
+      "date": "2026-03-10",
+      "id": 104
+    },
+    {
+      "amount": 1276,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-10-11",
+      "id": 105
+    },
+    {
+      "amount": 244,
+      "category": "travel",
+      "description": "metro card recharge",
+      "date": "2026-11-06",
+      "id": 106
+    },
+    {
+      "amount": 73,
+      "category": "travel",
+      "description": "auto rickshaw",
+      "date": "2026-04-15",
+      "id": 107
+    },
+    {
+      "amount": 235,
+      "category": "fun",
+      "description": "museum entry",
+      "date": "2026-09-16",
+      "id": 108
+    },
+    {
+      "amount": 403,
+      "category": "Subscription",
+      "description": "Amazon Prime",
+      "date": "2026-02-17",
+      "occurrence": "yearly",
+      "id": 109
+    },
+    {
+      "amount": 429,
+      "category": "game",
+      "description": "GTA 6",
+      "date": "2026-06-20",
+      "id": 110
+    },
+    {
+      "amount": 63,
+      "category": "travel",
+      "description": "auto rickshaw",
+      "date": "2026-03-24",
+      "id": 111
+    },
+    {
+      "amount": 3259,
+      "category": "fun",
+      "description": "concert",
+      "date": "2026-12-28",
+      "id": 112
+    },
+    {
+      "amount": 77,
+      "category": "Subscription",
+      "description": "iCloud storage",
+      "date": "2026-02-27",
+      "occurrence": "monthly",
+      "id": 113
+    }
+  ]
+}
