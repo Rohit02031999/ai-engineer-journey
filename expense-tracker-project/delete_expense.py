@@ -8,7 +8,7 @@ class DeleteExpense:
 
     def delete_expense(self, deleteValue):
         try:
-            with open("expenses.json", "r") as expense_list_file:
+            with open("expense-tracker-project/expenses.json", "r") as expense_list_file:
                 expense_list_data = json.load(expense_list_file)
 
             foundExpense = False
@@ -19,7 +19,7 @@ class DeleteExpense:
                     continue
                 updated_expense_list_data["expenses"].append(eachExpense)
 
-            with open("expenses.json", "w") as updated_expense_list_file:
+            with open("expense-tracker-project/expenses.json", "w") as updated_expense_list_file:
                 json.dump(updated_expense_list_data, updated_expense_list_file, indent=2)
             if not foundExpense:
                 print("No record found to delete with the provided ID value")

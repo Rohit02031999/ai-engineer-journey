@@ -4,7 +4,7 @@ class ShowExpenses:
 
     def show_all_expense(self):
         try:
-            with open("expenses.json", "r") as expense_list_file:
+            with open("expense-tracker-project/expenses.json", "r") as expense_list_file:
                 expense_list_data = json.load(expense_list_file)
 
             for eachExpense in expense_list_data["expenses"]:

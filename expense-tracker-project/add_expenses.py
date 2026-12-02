@@ -17,7 +17,7 @@ class AddExpenses:
 
     def dump_json(self, expense_details):
         try:
-            with open("expenses.json", "r") as expense_file:
+            with open("expense-tracker-project/expenses.json", "r") as expense_file:
                 expense_file_data = json.load(expense_file)
         except:
             expense_file_data = {"expenses": []}
@@ -29,7 +29,7 @@ class AddExpenses:
             expense_details["id"] = existingExpenseCount+1
             expense_file_data["expenses"].append(expense_details)
         
-            with open("expenses.json", "w") as expense_file:
+            with open("expense-tracker-project/expenses.json", "w") as expense_file:
                 json.dump(expense_file_data, expense_file, indent = 2)
             self.__str__(expense_details["id"])
 
