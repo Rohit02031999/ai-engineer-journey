@@ -25,6 +25,8 @@ class AddExpenses:
         if not expense_details:
             expense_file_data = {"expenses": []}
         else:
+            existingExpenseCount = len(expense_file_data["expenses"])
+            expense_details["id"] = existingExpenseCount+1
             expense_file_data["expenses"].append(expense_details)
         
         with open("expenses.json", "w") as expense_file:
