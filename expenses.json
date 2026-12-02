@@ -20,6 +20,42 @@
       "description": "GTA 6",
       "date": "2026-10-10",
       "id": 5
+    },
+    {
+      "amount": 699,
+      "category": "Subscription",
+      "description": "Netflix",
+      "date": "2026-08-08",
+      "occurrence": "monthly",
+      "id": 4
+    },
+    {
+      "amount": 800,
+      "category": "travel",
+      "description": "travel",
+      "date": "2026-09-03",
+      "id": 5
+    },
+    {
+      "amount": 100,
+      "category": "food",
+      "description": "breakfast",
+      "date": "2026-12-11",
+      "id": 6
+    },
+    {
+      "amount": 566,
+      "category": "shopping",
+      "description": "clothes",
+      "date": "2026-11-11",
+      "id": 7
+    },
+    {
+      "amount": 677,
+      "category": "fun",
+      "description": "fun park",
+      "date": "2026-01-01",
+      "id": 8
     }
   ]
 }

@@ -3,6 +3,7 @@ from add_expenses import AddExpenses, RecurringExpense
 from show_expenses import ShowExpenses
 from filter_category import FilterCategory
 from delete_expense import DeleteExpense
+import traceback
 class MainMenu:
 
     @staticmethod
@@ -32,8 +33,6 @@ class MainMenu:
 
                     expense_inst = AddExpenses(expenseAmount, expenseCategory, expenseDesc, expenseDate)
                     expense_inst.add_expense(expenseAmount, expenseCategory, expenseDesc, expenseDate)
-                    expense_inst.__repr__(expenseAmount, expenseCategory, expenseDesc, expenseDate)
-                    expense_inst.__str__(expenseAmount, expenseCategory, expenseDesc, expenseDate)
                 elif(user_input == 2):
                     expenseRecrAmount = int(input("Amount: "))
                     expenseRecrCategory = input("Category: ")
@@ -43,8 +42,6 @@ class MainMenu:
 
                     recr_expense_inst = RecurringExpense(expenseRecrAmount, expenseRecrCategory, expenseRecrDesc, expenseRecrDate, expenseRecrOccr)
                     recr_expense_inst.add_expense(expenseRecrAmount, expenseRecrCategory, expenseRecrDesc, expenseRecrDate, expenseRecrOccr)
-                    recr_expense_inst.__repr__(expenseRecrAmount, expenseRecrCategory, expenseRecrDesc, expenseRecrDate, expenseRecrOccr)
-                    recr_expense_inst.__str__(expenseRecrAmount, expenseRecrCategory, expenseRecrDesc, expenseRecrDate, expenseRecrOccr)
                 elif(user_input == 3):
                     show_expense = ShowExpenses()
                     show_expense.show_all_expense()
@@ -60,5 +57,5 @@ class MainMenu:
                     break
                 else:
                     raise Exception ("Invalid input. Try again")
-        except Exception as e:
-            print(f"{e}")
+        except Exception:
+            traceback.print_exc()

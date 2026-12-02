@@ -11,9 +11,11 @@ class ShowExpenses:
         if not expense_list_data:
             print("No expenses are recorded yet.")
         else:
-            for index, eachExpense in enumerate(expense_list_data["expenses"], start=1):
-                expenseRowValue = str(index) + ' | '
+            for eachExpense in expense_list_data["expenses"]:
+                expenseRowValue = str(eachExpense.get("id")) + ' | '
                 for eachCategory in eachExpense:
+                    if(eachCategory == "id"):
+                        continue
                     expenseRowValue+= str(eachExpense[eachCategory]) + ' | '
                 print(expenseRowValue[:-2])
 

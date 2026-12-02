@@ -29,8 +29,12 @@ class AddExpenses:
             expense_details["id"] = existingExpenseCount+1
             expense_file_data["expenses"].append(expense_details)
         
-        with open("expenses.json", "w") as expense_file:
-            json.dump(expense_file_data, expense_file, indent = 2)
+            with open("expenses.json", "w") as expense_file:
+                json.dump(expense_file_data, expense_file, indent = 2)
+            self.__str__(expense_details["id"])
+
+    def __str__(self, expense_id):
+        print("Expense has been added successfully with Id number - {}".format(expense_id))
 
 
 class RecurringExpense (AddExpenses):
