@@ -9,6 +9,12 @@ client = genai.Client(api_key=os.getenv("GEMINI_KEY"))
 user_input = input("Ask gemini: ")
 interactions = client.interactions.create(
                     model = os.getenv("GEMINI_MODEL"),
-                    input = user_input
+                    system_instruction='My name is XYZ. I love to watch anime.',
+                    input = user_input,
+                    generation_config={
+                        'temperature': 1.5,
+                        'max_output_tokens': 500,
+                        'thinking_level': 'medium'
+                    }
                 )
 print(interactions.output_text)
